@@ -95,4 +95,4 @@ test_*.py
 # 忽略配置文件
 config.json
 settings.json
-credentials.json
+credentials.json/projects/existing-project/
