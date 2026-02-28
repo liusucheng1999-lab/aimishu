@@ -1,0 +1,98 @@
+# 忽略敏感配置文件
+personal_funds_config.json  # 包含你的基金持仓，建议不提交
+
+# 忽略缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 忽略日志文件
+*.log
+*.txt
+*.log.*
+
+# 忽略系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 忽略IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 忽略OpenClaw内部文件
+.openclaw/
+openclaw/
+
+# 忽略媒体文件
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.mp3
+
+# 忽略临时报告文件
+*_report_*.txt
+*_report_*.md
+push_*.txt
+realtime_*.txt
+
+# 但保留重要的报告文件
+!complete_fund_report_*.md
+!final_complete_report_*.md
+!correct_color_report_*.md
+
+# 忽略内存文件（可能包含敏感信息）
+memory/
+!memory/README.md
+
+# 忽略技能目录中的临时文件
+skills/*/tmp/
+skills/*/temp/
+
+# 忽略项目目录中的临时文件
+projects/*/tmp/
+projects/*/temp/
+
+# 忽略Python虚拟环境
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# 忽略测试文件
+test_*.py
+*_test.py
+
+# 忽略Jupyter notebooks的检查点
+.ipynb_checkpoints
+
+# 忽略配置文件
+config.json
+settings.json
+credentials.json
